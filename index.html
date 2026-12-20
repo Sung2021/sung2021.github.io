@@ -11,7 +11,7 @@
 
 
 
-<title>Hi! I am Sung</title>
+<title>Sung Rye Park</title>
 
 <script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
 // be compatible with the behavior of Pandoc < 2.8).
@@ -1719,7 +1719,7 @@ border-radius: 0px;
 
 
 
-<h1 class="title toc-ignore">Hi! I am Sung</h1>
+<h1 class="title toc-ignore">Sung Rye Park</h1>
 
 </div>
 
@@ -1824,14 +1824,62 @@ margin: 0;
 h1 { font-size: 1.75em; }
 h2 { font-size: 1.4em; }
 h3 { font-size: 1.1em; }
+.intro-line {
+color: #2c3e50;
+font-size: 0.95em;
+font-weight: 600;
+}
+.intro-actions {
+display: flex;
+flex-wrap: wrap;
+gap: 8px;
+margin: 14px 0 24px;
+}
+.toc-details > summary { display: none; }
+@media (max-width: 767px) {
+.toc-content {
+padding-left: 15px;
+padding-right: 15px;
+}
+.intro-line {
+font-size: clamp(11.5px, 3.6vw, 14px);
+letter-spacing: -0.2px;
+white-space: nowrap;
+}
+.toc-details > summary {
+display: list-item;
+cursor: pointer;
+margin: 15px 0;
+}
+}
 </style>
-<hr />
+<script>
+(function () {
+  var toc = document.getElementById("TOC");
+  if (!toc) return;
+  var details = document.createElement("details");
+  details.className = "toc-details";
+  var summary = document.createElement("summary");
+  summary.textContent = "Contents";
+  toc.parentNode.insertBefore(details, toc);
+  details.appendChild(summary);
+  details.appendChild(toc);
+  var narrow = window.matchMedia("(max-width: 767px)");
+  function updateToc() { details.open = !narrow.matches; }
+  updateToc();
+  narrow.addEventListener("change", updateToc);
+})();
+</script>
+<p class="intro-line">
+Computational Biologist · Translational Drug Discovery
+</p>
+<div class="intro-actions">
+<p><a href="info/resume/SungryePark_resume.pdf" class="btn btn-primary">CV</a>
+<a href="#projects" class="btn btn-default">Selected Work</a></p>
+</div>
 <div id="about" class="section level1">
-<h1>Sung Rye Park</h1>
+<h1>About</h1>
 <div class="about-right">
-<p><span style="font-size:1.5em; font-weight:700;">COMPUTATIONAL
-BIOLOGIST</span><br />
-<em>Specializing in Translational Drug Discovery</em></p>
 <p>Computational Biologist with 7+ years of experience in multi-omics
 integration and translational biomarker analysis. Proven track record of
 pharma collaborations (BMS, Takeda, Japan Tobacco) and contributions to
@@ -1848,7 +1896,7 @@ complex, heterogeneous datasets. <br><br></p>
 Machine Learning · Pipeline development · Analytical templates ·
 Interactive reports</p>
 </div>
-<p><br> <a href="info/resume/SungryePark_resume.pdf" class="btn btn-primary">CV</a>   <a href="https://github.com/sung2021" class="btn btn-default" target="_blank">GitHub</a>   <a href="https://www.linkedin.com/in/sung-rye-park-8a130098/" class="btn btn-default" target="_blank">LinkedIn</a></p>
+<p><br> <a href="https://github.com/sung2021" class="btn btn-default" target="_blank">GitHub</a>   <a href="https://www.linkedin.com/in/sung-rye-park-8a130098/" class="btn btn-default" target="_blank">LinkedIn</a></p>
 </div>
 <hr />
 </div>

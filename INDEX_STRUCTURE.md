@@ -32,9 +32,11 @@ Live: https://sung2021.github.io
 ## Section Structure
 
 ### 1. About `{#about}`
+- Header: name, specialty, and side-by-side CV / Selected Work buttons
+- Floating TOC is collapsible on narrow screens and stays open on desktop
 - Single `.about-right` box (shadow, rounded)
 - Inner grey box: Domains + Expertise
-- Buttons: CV (primary), GitHub, LinkedIn
+- Profile links: GitHub, LinkedIn
 
 ### 2. Featured Projects `{#projects}`
 - Pandoc fenced div `::: {.row}` + `::: {.col-md-6}` — 2열 그리드
