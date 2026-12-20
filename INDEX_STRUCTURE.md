@@ -39,17 +39,17 @@ Live: https://sung2021.github.io
 - Profile links: GitHub, LinkedIn
 
 ### 2. Featured Projects `{#projects}`
-- Pandoc fenced div `::: {.row}` + `::: {.col-md-6}` — 2열 그리드
-- 4 cards: `<div class="card-comp card-project">`
-- Projects: TLE3 multi-omics (NI 2024), STING Agonist (BMS), Virtual Patient Cohort (Battelle), Cell Image + RNA-seq MOFA2
+- Pandoc fenced div `::: {.row}` + `::: {.col-md-12}` — 1열 그리드
+- 6 cards: `<div class="card-comp card-project">`
+- Projects: Tle3 CD8+ T cell fate, PEG-delivered STING agonist analysis, Virtual Patient Cohorts for Drug Response Modeling, Compound Response Profiling, ASPM cell-type discovery, reverse vaccinology workflow
 
 ### 3. Selected Publications `{#publications}`
-- `<div class="row">` + `<div class="col-md-4">` — 3열 그리드 (Bootstrap HTML)
-- 5 cards: `.pub-card` with `.pub-journal`, `.pub-year`, `.pub-title`, `.pub-badge`
-- All 5 papers linked (PMC or DOI)
+- `<div class="row">` + `<div class="col-md-6">` — 2열 그리드 (Bootstrap HTML)
+- 6 cards: `.pub-card` with `.pub-journal`, `.pub-year`, `.pub-title`, `.pub-badge`
+- All 6 papers linked (PMC or DOI), including the ASPM bioRxiv preprint (2025)
 
 ### 4. Analysis Workflows `{#workflows}`
-- 5 `.workflow-card` in 3열 그리드
+- 5 `.workflow-card` in 2열 그리드
 - Links to live pages: scRNAseq.html, RNAseq.html, ChIP_seq.html, General_workflow2.html
 
 ### 5. Experience `{#experience}`

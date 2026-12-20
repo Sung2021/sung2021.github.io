@@ -172,14 +172,16 @@ h3 { font-size: 1.1em; }
 
 <div class="about-right">
 
-Computational Biologist with 7+ years of experience in multi-omics integration and translational biomarker analysis. Proven track record of pharma collaborations (BMS, Takeda, Japan Tobacco) and contributions to biological insights in oncology, immunology, and metabolic disease. Currently at Battelle, applying AI/ML to analytical pipelines and developing scalable workflows.
+Computational biologist and bioinformatician since 2018, specializing in how omics profiles change in response to perturbations such as treatment, exposure, or disease. Combines biological domain knowledge with analytical design to turn multi-omics data into decisions for pharmaceutical, research, and government programs.
 
-Develops analytical frameworks that integrate biology, machine learning, and multi-omics data to drive systems-level insights from complex, heterogeneous datasets.
+Builds clear, user-facing reports and visualizations for scientists and decision-makers, and standardizes study data for regulatory submission (CDISC SEND). Co-first author of a [Nature Immunology (2024)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10916363/) study on Tle3-mediated CD8+ T cell fate.
+
+Recent work includes protein-level analysis for reverse vaccinology (antigen and epitope prioritization), neurodevelopmental evidence review in ASPM organoid studies, and ML-enabled analytical pipelines.
 <br><br>
 
 <div style="background:#f4f6f8; border-radius:6px; padding:12px 16px; font-size:0.88em; color:#555;">
-**Domains:** Immuno-oncology · Metabolic disease (NAFLD) · Neurodegeneration (AD, TBI)  
-**Expertise:** Single cell · Multi-omics integration · Machine Learning · Pipeline development · Analytical templates · Interactive reports
+**Domains:** Reverse vaccinology & protein biology · Neurodevelopment · Immuno-oncology · Metabolic disease<br>
+**Expertise:** Single-cell · Multi-omics integration · Perturbation response analysis · Biology-guided analysis design · Machine learning · Pipeline development · Interactive reports · Data visualization · SEND data standardization
 </div>
 
 <br>
@@ -192,51 +194,75 @@ Develops analytical frameworks that integrate biology, machine learning, and mul
 
 # Featured Projects {#projects}
 
-2024- Present
+::: {.row}
+::: {.col-md-12}
+<div class="card-comp card-project" style="margin-bottom:20px;">
+### **Tle3 Regulates CD8+ T Cell Fate: Multi-omics Integration**
+- Revealed that the transcriptional cofactor Tle3 represses central memory and activates effector memory programs in CD8+ T cells, as co-first author of a [Nature Immunology (2024)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10916363/) study.
+- Led the initial bioinformatics analysis, integrating scRNA-seq/CITE-seq, ATAC-seq, and CUT&RUN (TLE3) data to link Tle3 chromatin binding with gene expression and identify Tbet as a new Tle3 partner.
+- Provided the computational analyses that drove biology-guided feature selection, connecting chromatin states with differentially expressed genes.
+<br><br>
+`Multi-omics integration` `scRNA-seq` `CITE-seq` `ATAC-seq` `CUT&RUN` `T cell fate` `Immunology`
+</div>
+:::
+::: {.col-md-12}
+<div class="card-comp card-project" style="margin-bottom:20px;">
+### **Single-Cell Analysis of PEG-Delivered STING Agonist in TNBC Models**
+- Analyzed scRNA-seq data of CD45+ immune cells from mouse 4T1 tumors treated with a PEG-delivered STING agonist, identifying interferon-induced gene signatures in antigen-presenting cell and macrophage clusters.
+- Analyzed scTCR-seq profiles from tumors and peripheral blood, finding no unique clonotype expansion, which motivated combining STING agonism with CAR T cell therapy.
+- Co-authored the study published in [Cell Reports Medicine (2025)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12281382/).
+<br><br>
+`Single-cell RNA-seq` `scTCR-seq` `STING agonist` `CAR T cell therapy` `Immuno-oncology` `Mouse models`
+</div>
+:::
+:::
 
 ::: {.row}
-::: {.col-md-6}
+::: {.col-md-12}
 <div class="card-comp card-project" style="margin-bottom:20px;">
-### **Novel function of Tle3: Multi-omics approach**
-- Four modalities with pair-wise integration
-- scRNA-seq, RNA-seq, ATAC-seq, Cut&Run (TLE3)
-- *Nature Immunology* (2024); co-first author
+### **Virtual Patient Cohorts for Drug Response Modeling**
+- Defined the project scope and led development of a conditional variational autoencoder (CVAE) for lung adenocarcinoma under an internal research award.
+- Generated 400+ synthetic patient profiles from TCGA-LUAD transcriptomes, stratified by disease status.
+- Scored transcriptomic similarity across 10,000+ synthetic profile-cell line pairs using CCLE baseline transcriptomes.
+- Reweighted DepMap drug response data with these similarity scores to estimate drug responses in the virtual cohort.
 <br><br>
-`Hackensack Meridian Health` `Pair-wise integration` `Immunology` `T cell` `Lineage`
+`Project Lead` `CVAE` `TCGA-LUAD` `CCLE` `DepMap` `Drug response modeling`
 </div>
 :::
-::: {.col-md-6}
+::: {.col-md-12}
 <div class="card-comp card-project" style="margin-bottom:20px;">
-### **STING Agonist Response: BMS Collaboration**
-- Responding cell type stratification
-- scRNA-seq + scTCR-seq
-- *Cell Reports Medicine* (2025)
+### **Compound Response Profiling with Cell Painting and RNA-seq**
+- Built an automated workflow integrating Cell Painting and RNA-seq profiles across 128 compounds, with a comprehensive report covering DRomics-based dose-response modeling and final compound clustering.
+- Benchmarked MOFA2 and DIABLO against the client's own experimental data, then grouped compounds by their response profiles.
+- Presented the methodology and code as a poster at EUROTOX 2026.
+- Identified gene expression and morphological features most strongly associated with compound response at selected concentrations, and linked them to the report.
 <br><br>
-`Dana Farber` `Single-cell RNA-seq` `scTCR-seq` `Immunology` `Oncology` `Deconvolution`
+`Cell Painting` `RNA-seq` `Multi-omics integration` `Dose-response modeling` `MOFA2` `DIABLO` `Drug response profiling` `Bioinformatics`
 </div>
 :::
 :::
 
 ::: {.row}
-::: {.col-md-6}
+::: {.col-md-12}
 <div class="card-comp card-project" style="margin-bottom:20px;">
-### **Virtual Patient Cohort Generation (MicroIRAD)**
-- CVAE framework learning TCGA-LUAD
-- 400+ synthetic patients
-- Patient-Model cell line pair similarity score (10,000+)
-- Preclinical go/no-go decision support
+### **Cell-Type Discovery in an ASPM Study**
+- Identified a cell type that standard clustering failed to resolve, using marker gene combination analysis of scRNA-seq data.
+- Independently performed the computational analysis, from data analysis to expression signature definition.
+- Compared the expression signature with organoid data, supporting a follow-up experimental finding from a collaborating lab.
+- Published as a [bioRxiv preprint (2025)](https://doi.org/10.1101/2025.02.17.638753).
 <br><br>
-`Battelle` `Deep Learning` `PyTorch/Tensorflow` `CVAE` `TCGA` `LUAD` `AutoEncoder`
+`Bioinformatics` `Single-cell RNA-seq` `Cell type annotation` `Marker gene analysis` `Organoid data comparison` `Neurodevelopment`
 </div>
 :::
-::: {.col-md-6}
+::: {.col-md-12}
 <div class="card-comp card-project" style="margin-bottom:20px;">
-### **Cell image + RNA-seq by MOFA2**
-- Phenotypic profiling + Transcriptome
-- Large scale compound response study
-- End-to-end integration pipeline
+### **Reverse Vaccinology Workflow Design: Antigen and Epitope Candidate Prioritization**
+- Designed an end-to-end workflow from genome annotation to epitope shortlisting.
+- Defined criteria for prioritizing antigen candidates.
+- Integrated localization, toxicity, immunogenicity, and MHC-binding tools into a Nextflow pipeline; validated it with local smoke tests, with HPC deployment planned.
+- Built ID-based evaluation matrices for traceable protein and epitope review.
 <br><br>
-`Battelle` `MOFA2` `Cell Painting` `Transcriptome` `Drug response` `Human lung cancer` `Multiomics`
+`Reverse vaccinology` `Nextflow` `Candidate prioritization` `Subcellular localization` `Toxicity prediction` `Immunogenicity` `MHC binding prediction` `Epitope prediction`
 </div>
 :::
 :::
@@ -247,15 +273,15 @@ Develops analytical frameworks that integrate biology, machine learning, and mul
 
 <div class="row">
 
-<div class="col-md-4">
+<div class="col-md-6">
 <div class="pub-card">
-<div class="pub-journal">Nature Immunology <span class="pub-year">2024</span></div>
-<div class="pub-title">The transcriptional cofactor Tle3 reciprocally controls effector and central memory CD8+ T cell fates.</div>
-<div class="pub-badge">Co-first author &nbsp;·&nbsp; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10916363/" target="_blank">View Paper →</a></div>
+<div class="pub-journal">bioRxiv preprint <span class="pub-year">2025</span></div>
+<div class="pub-title">Autism-associated ASPM variant causes macrocephaly and social-cognitive deficits in mice.</div>
+<div class="pub-badge"><a href="https://doi.org/10.1101/2025.02.17.638753" target="_blank">View Preprint →</a></div>
 </div>
 </div>
 
-<div class="col-md-4">
+<div class="col-md-6">
 <div class="pub-card">
 <div class="pub-journal">Cell Reports Medicine <span class="pub-year">2025</span></div>
 <div class="pub-title">Immune targeting of triple-negative breast cancer through a clinically actionable STING agonist-CAR T cell platform.</div>
@@ -263,7 +289,17 @@ Develops analytical frameworks that integrate biology, machine learning, and mul
 </div>
 </div>
 
-<div class="col-md-4">
+</div>
+<div class="row">
+<div class="col-md-6">
+<div class="pub-card">
+<div class="pub-journal">Nature Immunology <span class="pub-year">2024</span></div>
+<div class="pub-title">The transcriptional cofactor Tle3 reciprocally controls effector and central memory CD8+ T cell fates.</div>
+<div class="pub-badge">Co-first author &nbsp;·&nbsp; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10916363/" target="_blank">View Paper →</a></div>
+</div>
+</div>
+
+<div class="col-md-6">
 <div class="pub-card">
 <div class="pub-journal">Cell <span class="pub-year">2021</span></div>
 <div class="pub-title">Seq-Scope: Microscopic examination of spatial transcriptome.</div>
@@ -273,15 +309,15 @@ Develops analytical frameworks that integrate biology, machine learning, and mul
 
 </div>
 <div class="row">
-<div class="col-md-4">
+<div class="col-md-6">
 <div class="pub-card">
-<div class="pub-journal">Cell Reports <span class="pub-year">2021</span></div>
+<div class="pub-journal">Cell Reports <span class="pub-year">2020</span></div>
 <div class="pub-title">Single cell transcriptome analysis of colon cancer cell response to 5-fluorouracil-induced DNA damage.</div>
 <div class="pub-badge">First author &nbsp;·&nbsp; <a href="https://doi.org/10.1016/j.celrep.2020.108077" target="_blank">View Paper →</a></div>
 </div>
 </div>
 
-<div class="col-md-4">
+<div class="col-md-6">
 <div class="pub-card">
 <div class="pub-journal">AJP-Endocrinology and Metabolism <span class="pub-year">2020</span></div>
 <div class="pub-title">Holistic Characterization of Single Hepatocyte Transcriptome Responses to High Fat Diet.</div>
@@ -297,7 +333,7 @@ Develops analytical frameworks that integrate biology, machine learning, and mul
 
 <div class="row">
 
-<div class="col-md-4">
+<div class="col-md-6">
 <div class="workflow-card">
 <div class="pub-journal">Single Cell RNA-seq</div>
 <div class="pub-title">QC, integration (Harmony), UMAP/clustering, cell type annotation, trajectory, AUC, scTCR-seq preprocessing</div>
@@ -305,7 +341,7 @@ Develops analytical frameworks that integrate biology, machine learning, and mul
 </div>
 </div>
 
-<div class="col-md-4">
+<div class="col-md-6">
 <div class="workflow-card">
 <div class="pub-journal">Bulk RNA-seq</div>
 <div class="pub-title">PCA, TPM, DEG analysis, GSEA/ssGSEA, K-means clustering, feature selection</div>
@@ -313,17 +349,16 @@ Develops analytical frameworks that integrate biology, machine learning, and mul
 </div>
 </div>
 
-<div class="col-md-4">
+</div>
+<div class="row">
+<div class="col-md-6">
 <div class="workflow-card">
 <div class="pub-journal">NK cell identification using ML</div>
 <div class="pub-title">Elastic Net for feature selection, K-means + DEG-based pattern identification (bulk RNA-seq)</div>
-<div class="pub-badge"><a href="" target="_blank">View Example →</a></div>
-</div>
 </div>
 </div>
 
-<div class="row">
-<div class="col-md-4">
+<div class="col-md-6">
 <div class="workflow-card">
 <div class="pub-journal">Chromatin & Epigenomics</div>
 <div class="pub-title">ChIP-seq, ATAC-seq, CUT&RUN pipelines — peak calling, motif analysis</div>
@@ -331,7 +366,9 @@ Develops analytical frameworks that integrate biology, machine learning, and mul
 </div>
 </div>
 
-<div class="col-md-4">
+</div>
+<div class="row">
+<div class="col-md-6">
 <div class="workflow-card">
 <div class="pub-journal">Omics Analytical Pipelines</div>
 <div class="pub-title">Pipelines Collections; scRNAseq, RNA-seq, DNA-seq, ML</div>
